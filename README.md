@@ -1,31 +1,33 @@
 # 🔎 Job Aggregator (Intern + New Grad)
 
-Last updated: **2026-12-11T10:02:21Z**
+Last updated: **2026-12-12T06:15:20Z**
 
 ## Summary
-- Total listings parsed (all sources): **3248**
-- Intern (before filtering): **1145** | New Grad (before filtering): **2103**
-- Sources: linkedin (3248)
+- Total listings parsed (all sources): **4200**
+- Intern (before filtering): **1520** | New Grad (before filtering): **2680**
+- Sources: linkedin (4200)
 
 Download full datasets: **[CSV](data/jobs.csv)** | **[JSON](data/jobs.json)**
 
 ### Top 300 Intern postings (last 3 days, deduped, ≤3/company, strict title+company filters)
 | Company | Title | Location | Posted | Link | Applied |
 |---|---|---|---|---|---|
-| DoorDash | Software Engineer, Intern (Summer 2027) - US | San Francisco, CA | Dec 11 | [Link](https://www.linkedin.com/jobs/view/software-engineer-intern-summer-2027-us-at-doordash-4465267257?position=6&pageNum=0&refId=yGD0FUVzkuNnX4zMVdW19A%3D%3D&trackingId=4mcdJRK29ZUiYu195OWyRQ%3D%3D) | ☐ |
-| Cisco | Software Engineer Full Stack Backend I (Intern) – United States | Ann Arbor, MI | Dec 10 | [Link](https://www.linkedin.com/jobs/view/software-engineer-full-stack-backend-i-intern-%E2%80%93-united-states-at-cisco-4500649556?position=2&pageNum=0&refId=NHwXwJMvOl%2FWA7ZUzakhFA%3D%3D&trackingId=R82LyotILljg4IboKZ2FZw%3D%3D) | ☐ |
-| Dassault Systèmes | INTERNSHIP - CFD QA Software Engineer | Waltham, MA | Dec 10 | [Link](https://www.linkedin.com/jobs/view/internship-cfd-qa-software-engineer-at-dassault-syst%C3%A8mes-4484717351?position=10&pageNum=7&refId=nwnZsHGYIoEPf22BWR%2FsZA%3D%3D&trackingId=x7zNR35k3UCBymxEOWuNcw%3D%3D) | ☐ |
-| Dassault Systèmes | INTERNSHIP - Data Science | Waltham, MA | Dec 10 | [Link](https://www.linkedin.com/jobs/view/internship-data-science-at-dassault-syst%C3%A8mes-4484711714?position=9&pageNum=0&refId=Nx50rqSzbbYxoNLbkI3GZw%3D%3D&trackingId=QDbYbgaBr9YZ95si%2FSui8A%3D%3D) | ☐ |
-| Draper | Software Engineering Intern (Summer 2027) | Greater Boston | Dec 10 | [Link](https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-draper-4499714224?position=9&pageNum=0&refId=AZE8RbFspTMm%2ByNt7Rbcgw%3D%3D&trackingId=vekrQ2NKXYZCODQFu1TZug%3D%3D) | ☐ |
-| Meta | Data Scientist Intern, Product Analytics (Summer 2027) | New York, NY | Dec 10 | [Link](https://www.linkedin.com/jobs/view/data-scientist-intern-product-analytics-summer-2027-at-meta-4476575911?position=7&pageNum=0&refId=r%2FB1srSZy7KWnH%2FHVP5Pyw%3D%3D&trackingId=EQ6JAOfIYaGr%2Bfdq6jwpkQ%3D%3D) | ☐ |
-| PTC | Full-Stack Engineering Intern, Cloud Data Management (CAD) | Boston, MA | Dec 10 | [Link](https://www.linkedin.com/jobs/view/full-stack-engineering-intern-cloud-data-management-cad-at-ptc-4492407759?position=8&pageNum=0&refId=AZE8RbFspTMm%2ByNt7Rbcgw%3D%3D&trackingId=AfnHQuNd8eMGWXEsoEa0Gw%3D%3D) | ☐ |
-| Verkada | Backend Software Engineering Intern 2027 | San Mateo, CA | Dec 10 | [Link](https://www.linkedin.com/jobs/view/backend-software-engineering-intern-2027-at-verkada-4459086087?position=1&pageNum=2&refId=thgiTOaIyl5b6%2BR3Jg60%2Fg%3D%3D&trackingId=ss6jphP2sWLrovEILYSehw%3D%3D) | ☐ |
-| Amazon | Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027 | Austin, TX | Dec 09 | [Link](https://www.linkedin.com/jobs/view/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027-at-amazon-4485385813?position=8&pageNum=0&refId=wPL9XD6nQOOY1D%2Fin%2FpP%2Bw%3D%3D&trackingId=kDu4WZr2S14dzbw96vHeYQ%3D%3D) | ☐ |
-| Baxter International Inc. | Intern - Data Science | Round Lake, IL | Dec 09 | [Link](https://www.linkedin.com/jobs/view/intern-data-science-at-baxter-international-inc-4497986484?position=2&pageNum=0&refId=QTpGGDeETukCjf3oOFPdhA%3D%3D&trackingId=r6lXLi1pbYgAbvaSMbAP8A%3D%3D) | ☐ |
-| Brevan Howard | 2027 Summer Internship Program – AI & Quantitative Analyst, New York | New York, NY | Dec 09 | [Link](https://www.linkedin.com/jobs/view/2027-summer-internship-program-%E2%80%93-ai-quantitative-analyst-new-york-at-brevan-howard-4467295649?position=4&pageNum=2&refId=jWNbplNuRePP21ju50fiow%3D%3D&trackingId=txg5TXsVdm%2Fy8jTVqtEhnA%3D%3D) | ☐ |
+| Akuna Capital | Quantitative Development & Strategy Intern, Summer 2027 | Chicago, IL | Dec 11 | [Link](https://www.linkedin.com/jobs/view/quantitative-development-strategy-intern-summer-2027-at-akuna-capital-4501547331?position=5&pageNum=2&refId=Kdzb8tYBl1im8sSK5zlJdA%3D%3D&trackingId=cQVw%2FRTXF%2BwIpzyodqeV%2FA%3D%3D) | ☐ |
+| Aspen Technology | Data Science Intern - Summer 2027 - Bedford, MA | Bedford, MA | Dec 11 | [Link](https://www.linkedin.com/jobs/view/data-science-intern-summer-2027-bedford-ma-at-aspen-technology-4467778717?position=3&pageNum=2&refId=mXYpuMNGZ%2BUs58tD3nmQcQ%3D%3D&trackingId=kkPoWGpa8CxhgFkoL%2F%2BtWQ%3D%3D) | ☐ |
+| DoorDash | Software Engineer, Intern (Summer 2027) - US | San Francisco, CA | Dec 11 | [Link](https://www.linkedin.com/jobs/view/software-engineer-intern-summer-2027-us-at-doordash-4465267257?position=6&pageNum=0&refId=9B5kRC6SaBLP2dERlFbe3A%3D%3D&trackingId=dT9ZH7JHi1pn0yG2OQpcmg%3D%3D) | ☐ |
+| Figma | Software Engineer Intern (Summer 2027) | San Francisco, CA | Dec 11 | [Link](https://www.linkedin.com/jobs/view/software-engineer-intern-summer-2027-at-figma-4466134044?position=10&pageNum=5&refId=R6PMijQpXaZmEvjnLF08uw%3D%3D&trackingId=9oAfB8DcunWv%2Birp11sYpg%3D%3D) | ☐ |
+| IBM | Data Science and AI Intern - Austin 2027 | Austin, TX | Dec 11 | [Link](https://www.linkedin.com/jobs/view/data-science-and-ai-intern-austin-2027-at-ibm-4499184218?position=3&pageNum=0&refId=4aj8awSmNEmNIWbNRhH7wg%3D%3D&trackingId=Z%2B%2BiBAd8%2B5cs1oQOuiYKiQ%3D%3D) | ☐ |
+| KLA | Software Engineer Intern | Ann Arbor, MI | Dec 11 | [Link](https://www.linkedin.com/jobs/view/software-engineer-intern-at-kla-4499513364?position=6&pageNum=0&refId=D3dpb75rxvVuha323XJ6yQ%3D%3D&trackingId=iTSW9HhIy0kILTiSUJMafw%3D%3D) | ☐ |
+| Microsoft | Research Intern - Machine Learning and Optimization - Redmond | Redmond, WA | Dec 11 | [Link](https://www.linkedin.com/jobs/view/research-intern-machine-learning-and-optimization-redmond-at-microsoft-4484975613?position=8&pageNum=0&refId=I9DnMJHJo9nIRE2BeFX1DQ%3D%3D&trackingId=xFYwx2FqHy7%2FZFmutKOeyA%3D%3D) | ☐ |
+| Verkada | Security Software Engineering Intern 2027 | San Mateo, CA | Dec 11 | [Link](https://www.linkedin.com/jobs/view/security-software-engineering-intern-2027-at-verkada-4459075219?position=6&pageNum=2&refId=l0Bi6ycAMJxSSreNzV0PmQ%3D%3D&trackingId=wxArTkctrUL8ihnRM9M0PA%3D%3D) | ☐ |
+| Cisco | Software Engineer Full Stack Backend I (Intern) – United States | Ann Arbor, MI | Dec 10 | [Link](https://www.linkedin.com/jobs/view/software-engineer-full-stack-backend-i-intern-%E2%80%93-united-states-at-cisco-4500649556?position=2&pageNum=0&refId=D3dpb75rxvVuha323XJ6yQ%3D%3D&trackingId=4%2B1cU7ZR%2FElhXe7KFIYMNQ%3D%3D) | ☐ |
+| Dassault Systèmes | INTERNSHIP - Data Science | Waltham, MA | Dec 10 | [Link](https://www.linkedin.com/jobs/view/internship-data-science-at-dassault-syst%C3%A8mes-4484711714?position=9&pageNum=0&refId=%2FTpv%2FZKlCG4qB3yCFMLbQQ%3D%3D&trackingId=l7oSG5ncyzPAlOn7MGnp%2BQ%3D%3D) | ☐ |
+| Meta | Data Scientist Intern, Product Analytics (Summer 2027) | New York, NY | Dec 10 | [Link](https://www.linkedin.com/jobs/view/data-scientist-intern-product-analytics-summer-2027-at-meta-4476575911?position=7&pageNum=0&refId=LjARQKNNIN%2BFDyMG2z3K%2Bw%3D%3D&trackingId=cDDmcX6qXL%2BtoCLcPaKaXA%3D%3D) | ☐ |
+| PTC | Full-Stack Engineering Intern, Cloud Data Management (CAD) | Boston, MA | Dec 10 | [Link](https://www.linkedin.com/jobs/view/full-stack-engineering-intern-cloud-data-management-cad-at-ptc-4492407759?position=10&pageNum=0&refId=BLdZ6TLl5UhlcJdeciFMxg%3D%3D&trackingId=X%2FkK1zBz6jr3%2BRIUuce9ng%3D%3D) | ☐ |
+| Seagate Technology | Software Engineering Summer 2027 Intern - Edge Engineering Client Software | Fremont, CA | Dec 10 | [Link](https://www.linkedin.com/jobs/view/software-engineering-summer-2027-intern-edge-engineering-client-software-at-seagate-technology-4499103080?position=2&pageNum=2&refId=l0Bi6ycAMJxSSreNzV0PmQ%3D%3D&trackingId=FLS6fA5JDJNTEbJTXVXZYA%3D%3D) | ☐ |
+| Verkada | Backend Software Engineering Intern 2027 | San Mateo, CA | Dec 10 | [Link](https://www.linkedin.com/jobs/view/backend-software-engineering-intern-2027-at-verkada-4459086087?position=1&pageNum=2&refId=mzJ2YPOj872Q20ZYWwhVBA%3D%3D&trackingId=%2BRIeP6rLi0d4b7lfyJkfXQ%3D%3D) | ☐ |
 
 ### Top 300 New Grad postings (last 3 days, deduped, ≤3/company, strict title+company filters)
 | Company | Title | Location | Posted | Link | Applied |
 |---|---|---|---|---|---|
-| Cadence | Adams MultiBody Dynamics Application Software Developer (Recent Grad 2026) | Livonia, MI | Dec 10 | [Link](https://www.linkedin.com/jobs/view/adams-multibody-dynamics-application-software-developer-recent-grad-2026-at-cadence-4447185926?position=2&pageNum=0&refId=BlHOJdn2UNeI8BxkyA34sA%3D%3D&trackingId=RsdHl4CnmmsH5oZsnJvnWg%3D%3D) | ☐ |
-| Applied Intuition | Cybersecurity Software Engineer - New Grad (2027) | Sunnyvale, CA | Dec 09 | [Link](https://www.linkedin.com/jobs/view/cybersecurity-software-engineer-new-grad-2027-at-applied-intuition-4461364374?position=10&pageNum=5&refId=kDb8tg1HxPTZx5MxoFr7IA%3D%3D&trackingId=5uTRq0Cu47qF9wigi6dkuw%3D%3D) | ☐ |
+| Cadence | Adams MultiBody Dynamics Application Software Developer (Recent Grad 2026) | Livonia, MI | Dec 10 | [Link](https://www.linkedin.com/jobs/view/adams-multibody-dynamics-application-software-developer-recent-grad-2026-at-cadence-4447185926?position=8&pageNum=5&refId=zz3it8VoVIDzdbn3Yb0UWA%3D%3D&trackingId=alVz5NJS7QVHFI1mb%2BXBPw%3D%3D) | ☐ |
